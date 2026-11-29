@@ -192,6 +192,70 @@
         },
         {
             "@type": "Question",
+            "name": "How does consent driven commerce work in agentic payments?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In consent driven commerce, the user authenticates once and signs a mandate before the purchase that states what an AI agent may buy, from whom, up to what value and for how long, and the agent presents that mandate at authorisation instead of a password. Everything hangs on how precisely the mandate was drawn, because it is the only place a human decision exists. A mandate naming a category and a ceiling has consented to considerably less than the transaction it will later be used to justify. The practical consequence is that consent becomes evidence you have to be able to produce afterwards, not a step you have to get past."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What role does user consent play in agentic payments?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In agentic payments, user consent is the only link between a purchase and a person who can be held to it, because no human confirms the individual transaction, so consent given in advance does the work a signature used to do. Two things are routinely conflated. Consent to process data is a privacy question and is well understood. Consent to be bound by a purchase your software makes is a contractual one and is not. Most implementations collect the first and assume it covers the second. If a dispute ever tests that assumption, the question will not be whether the user agreed to your terms, but whether the user agreed to this purchase before it happened."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do agentic commerce platforms manage consent and authentication?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Agentic commerce platforms keep three things apart: authentication, which proves once who the human is when the mandate is granted; agent identity, which proves which software is acting; and consent, the signed mandate that binds the two and sets the limits. The card networks and the emerging protocols now require an agent to be registered and verifiable before it can initiate anything. The Agent Payments Protocol and the Agentic Commerce Protocol converge on that shape, with a cryptographically signed mandate presented at authorisation and logged, and they are not the same protocol at the same layer. What no protocol decides for you is how narrowly your own mandates are drawn, and that is where the exposure sits."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is agent to agent authentication?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Agent to agent authentication is one piece of software proving to another that it is what it claims to be and that it acts for someone who authorised it. Human authentication answers a single question, whether the person is present. Agent to agent authentication has to answer three. Which agent is this, who does it act for, and what was it permitted to do. A merchant system receiving the request has no user in front of it and no session to trust, so it verifies a credential chain instead. This is why fragmented markets are slower than integrated ones. Where identity, payment and the merchant relationship sit with three different parties, that chain has to be established across all of them, for every transaction."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What are the compliance considerations for agentic payment implementation?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Agentic payment compliance rests on four duties, of which only one concerns payments: attribution, evidence, exception handling and named ownership of the agent. First, attribution. For any given transaction, can you show which mandate authorised it and who granted that mandate. Second, evidence. Can you reproduce that record months later in a form a regulator or a court will accept, rather than in application logs that rotate. Third, exception handling. What your system does when a mandate is exceeded or has expired is a compliance decision and not an engineering default. Fourth, the one that gets missed. Somebody inside your organisation owns the configuration, the monitoring and the release of the agent, and where that person is not named the accountability sits nowhere. Regulation on autonomous purchasing is still forming, so what protects you today is the record."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do enterprises integrate agentic commerce protocols into existing payment infrastructure stacks?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enterprises add agentic commerce protocols as an authorisation layer above their existing card rails, tokenisation and settlement, rather than replacing them. The protocols now in circulation sit at different heights in the stack and are not alternatives to one another. The Agentic Commerce Protocol addresses checkout and merchant integration, the Agent Payments Protocol addresses authorisation and consent, and x402 addresses machine to machine settlement. The card rails, the tokenisation and the settlement all stay. What is new is a signed mandate travelling with the transaction and an agent identity that has to be checked before authorisation. The integration work is therefore less about payments plumbing than about deciding which of your existing controls can read a mandate, and what happens to a transaction that arrives without one."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do agentic commerce frameworks handle payment exceptions?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Agentic commerce frameworks handle payment exceptions poorly so far, because the protocols define a valid transaction in detail and say little about the invalid ones, and this is where implementations break first. An exception is any transaction falling outside the mandate, being a price above the ceiling, a payee outside the permitted set, a mandate that has expired, or a good that turns out not to match the intent. Three answers are available and each is a business decision rather than a technical one. Fail the transaction and lose the sale. Escalate to the human and lose the automation. Or allow it inside a wider tolerance and carry the liability yourself. Deciding that in advance, per category and per value band, is the work, and it is why a cap is not an authorisation. Deciding it at the moment of the exception is how a dispute starts."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Which payment providers support consent-driven agentic commerce?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Visa Intelligent Commerce, Mastercard Agent Pay and Google's Agent Payments Protocol support consent-driven agentic commerce, each at a different layer, and none of them decides the scope of your mandates for you. Visa Intelligent Commerce went live in Europe in July 2026 with more than 30 issuers, and its Trusted Agent Protocol and Agent Directory let a merchant confirm that an agent is registered and authorised by an issuer. Mastercard Agent Pay carries Verifiable Intent, announced with Google in March 2026, a tamper-resistant record linking the account holder, the instructions given to the agent and the resulting transaction. Google's Agent Payments Protocol expresses consent as signed Checkout and Payment Mandates, open for the user's constraints and closed for a finalised purchase. OpenAI and Stripe maintain the Agentic Commerce Protocol for checkout and merchant integration, and Coinbase's x402 handles machine to machine settlement rather than consent. What each provider verifies is that a mandate exists and was signed. How narrowly it is drawn remains yours."
+            }
+        },
+        {
+            "@type": "Question",
             "name": "What is the Resonance Method?",
             "acceptedAnswer": {
                 "@type": "Answer",
@@ -252,71 +316,6 @@
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "By checking whether anyone can still reconstruct why a conclusion was reached. The risk AI introduces is not wrong answers, which organisations catch. It is fluent answers that nobody interrogates, accumulating into positions the organisation holds without knowing why it holds them. The practical discipline is unglamorous: require that any material conclusion carry its reasoning, its source and its author, and periodically test whether a decision made six months ago can still be explained by the people living with it."
-            }
-        }
-        ,
-        {
-            "@type": "Question",
-            "name": "How does consent driven commerce work in agentic payments?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "In consent driven commerce, the user authenticates once and signs a mandate before the purchase that states what an AI agent may buy, from whom, up to what value and for how long, and the agent presents that mandate at authorisation instead of a password. Everything hangs on how precisely the mandate was drawn, because it is the only place a human decision exists. A mandate naming a category and a ceiling has consented to considerably less than the transaction it will later be used to justify. The practical consequence is that consent becomes evidence you have to be able to produce afterwards, not a step you have to get past."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What role does user consent play in agentic payments?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "In agentic payments, user consent is the only link between a purchase and a person who can be held to it, because no human confirms the individual transaction, so consent given in advance does the work a signature used to do. Two things are routinely conflated. Consent to process data is a privacy question and is well understood. Consent to be bound by a purchase your software makes is a contractual one and is not. Most implementations collect the first and assume it covers the second. If a dispute ever tests that assumption, the question will not be whether the user agreed to your terms, but whether the user agreed to this purchase before it happened."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How do agentic commerce platforms manage consent and authentication?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Agentic commerce platforms keep three things apart: authentication, which proves once who the human is when the mandate is granted; agent identity, which proves which software is acting; and consent, the signed mandate that binds the two and sets the limits. The card networks and the emerging protocols now require an agent to be registered and verifiable before it can initiate anything. The Agent Payments Protocol and the Agentic Commerce Protocol converge on that shape, with a cryptographically signed mandate presented at authorisation and logged. What no protocol decides for you is how narrowly your own mandates are drawn, and that is where the exposure sits."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What is agent to agent authentication?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Agent to agent authentication is one piece of software proving to another that it is what it claims to be and that it acts for someone who authorised it. Human authentication answers a single question, whether the person is present. Agent to agent authentication has to answer three. Which agent is this, who does it act for, and what was it permitted to do. A merchant system receiving the request has no user in front of it and no session to trust, so it verifies a credential chain instead. This is why fragmented markets are slower than integrated ones. Where identity, payment and the merchant relationship sit with three different parties, that chain has to be established across all of them, for every transaction."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What are the compliance considerations for agentic payment implementation?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Agentic payment compliance rests on four duties, of which only one concerns payments: attribution, evidence, exception handling and named ownership of the agent. First, attribution. For any given transaction, can you show which mandate authorised it and who granted that mandate. Second, evidence. Can you reproduce that record months later in a form a regulator or a court will accept, rather than in application logs that rotate. Third, exception handling. What your system does when a mandate is exceeded or has expired is a compliance decision and not an engineering default. Fourth, the one that gets missed. Somebody inside your organisation owns the configuration, the monitoring and the release of the agent, and where that person is not named the accountability sits nowhere. Regulation on autonomous purchasing is still forming, so what protects you today is the record."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How do enterprises integrate agentic commerce protocols into existing payment infrastructure stacks?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Enterprises add agentic commerce protocols as an authorisation layer above their existing card rails, tokenisation and settlement, rather than replacing them. The protocols now in circulation sit at different heights in the stack and are not alternatives to one another. The Agentic Commerce Protocol addresses checkout and merchant integration, the Agent Payments Protocol addresses authorisation and consent, and x402 addresses machine to machine settlement. The card rails, the tokenisation and the settlement all stay. What is new is a signed mandate travelling with the transaction and an agent identity that has to be checked before authorisation. The integration work is therefore less about payments plumbing than about deciding which of your existing controls can read a mandate, and what happens to a transaction that arrives without one."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How do agentic commerce frameworks handle payment exceptions?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Agentic commerce frameworks handle payment exceptions poorly so far, because the protocols define a valid transaction in detail and say little about the invalid ones, and this is where implementations break first. An exception is any transaction falling outside the mandate, being a price above the ceiling, a payee outside the permitted set, a mandate that has expired, or a good that turns out not to match the intent. Three answers are available and each is a business decision rather than a technical one. Fail the transaction and lose the sale. Escalate to the human and lose the automation. Or allow it inside a wider tolerance and carry the liability yourself. Deciding that in advance, per category and per value band, is the work, and it is why a cap is not an authorisation. Deciding it at the moment of the exception is how a dispute starts."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Which payment providers support consent-driven agentic commerce?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Visa Intelligent Commerce, Mastercard Agent Pay and Google's Agent Payments Protocol support consent-driven agentic commerce, each at a different layer, and none of them decides the scope of your mandates for you. Visa Intelligent Commerce went live in Europe in July 2026 with more than 30 issuers, and its Trusted Agent Protocol and Agent Directory let a merchant confirm that an agent is registered and authorised by an issuer. Mastercard Agent Pay carries Verifiable Intent, announced with Google in March 2026, a tamper-resistant record linking the account holder, the instructions given to the agent and the resulting transaction. Google's Agent Payments Protocol expresses consent as signed Checkout and Payment Mandates, open for the user's constraints and closed for a finalised purchase. OpenAI and Stripe maintain the Agentic Commerce Protocol for checkout and merchant integration, and Coinbase's x402 handles machine to machine settlement rather than consent. What each provider verifies is that a mandate exists and was signed. How narrowly it is drawn remains yours."
             }
         }
     ],
@@ -870,7 +869,7 @@
                     <div class="faq-item">
                         <h2 class="faq-question">Will AI agents still visit our website?</h2>
                         <div class="faq-answer">
-                            <p>Not where an interface exists that serves them better. An agent evaluating a purchase requests availability, price and conditions through APIs and compares them mechanically. Your page is a detour with worse data access. This does not threaten your site as a brand asset. It threatens your site as <a href="https://contraco.net/agentic-travel-distribution.html">where the decision happens</a>. If your margin depends on a person comparing options on your screen and buying there, you lose that step. If your margin comes from inventory, buying power or product quality, you do not. The question is not whether your site survives, but whether your revenue lives in the interface or in the product.</p>
+                            <p>Not where an interface exists that serves them better. An agent evaluating a purchase requests availability, price and conditions through APIs and compares them mechanically. Your page is a detour with worse data access. This does not threaten your site as a brand asset. It threatens your site as <a href="https://contraco.net/agentic-travel-distribution.html">the place where the decision happens</a>. If your margin depends on a person comparing options on your screen and buying there, you lose that step. If your margin comes from inventory, buying power or product quality, you do not. The question is not whether your site survives, but whether your revenue lives in the interface or in the product.</p>
                         </div>
                     </div>
 
