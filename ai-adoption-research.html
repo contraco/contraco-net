@@ -38,6 +38,15 @@
     
     <!-- Fonts -->
     <style>
+        :root {
+            --primary-red: #C00000;
+            --deep-charcoal: #404040;
+            --warm-white: #F8F6F3;
+            --warm-gray-light: #E5E2DD;
+            --warm-gray-medium: #A8A5A0;
+            --warm-gray-dark: #6B6B6B;
+        }
+
 @font-face { font-family: 'Crimson Text'; font-style: normal; font-weight: 400; src: url('/fonts/crimson-text-v21-latin-regular.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'Crimson Text'; font-style: normal; font-weight: 600; src: url('/fonts/crimson-text-v21-latin-600.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'Crimson Text'; font-style: italic; font-weight: 400; src: url('/fonts/crimson-text-v21-latin-italic.woff2') format('woff2'); font-display: swap; }
@@ -75,7 +84,7 @@
 {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "AI Adoption Research & Strategies",
+        "headline": "The Psychology of AI Adoption: Why 73% of Digital Transformations Fail",
         "description": "73% of AI transformations fail at the human level. Research-backed adoption framework for enterprises to be in the 27% that succeed.",
         "url": "https://contraco.net/ai-adoption-research.html",
         "datePublished": "2025-08-27",
@@ -99,8 +108,8 @@
         body {
             font-family: var(--font-sans, 'Lato', sans-serif);
             line-height: 1.6;
-            color: #404040;
-            background-color: #F8F6F3;
+            color: var(--deep-charcoal);
+            background-color: var(--warm-white);
         }
 
         .container {
@@ -144,7 +153,7 @@
         .logo-fallback {
             font-size: 1.8rem;
             font-weight: 700;
-            color: #C00000;
+            color: var(--primary-red);
             font-family: 'Crimson Text', serif;
             display: none;
         }
@@ -166,13 +175,13 @@
 
         .nav-link {
             text-decoration: none;
-            color: #404040;
+            color: var(--deep-charcoal);
             font-weight: 500;
             font-size: 0.95rem;
         }
 
         .nav-link.active {
-            color: #C00000;
+            color: var(--primary-red);
         }
 
         /* Language Switcher */
@@ -184,7 +193,7 @@
 
         .lang-link {
             text-decoration: none;
-            color: #A8A5A0;
+            color: var(--warm-gray-medium);
             font-weight: 500;
             font-size: 0.85rem;
             padding: 4px 8px;
@@ -193,12 +202,12 @@
         }
 
         .lang-link:hover {
-            color: #C00000;
+            color: var(--primary-red);
             background-color: #ffffff;
         }
 
         .lang-link.active {
-            color: #C00000;
+            color: var(--primary-red);
             background-color: #ffffff;
             font-weight: 600;
         }
@@ -211,13 +220,13 @@
 
         /* Hero Section */
         .hero-section {
-            background: linear-gradient(135deg, #F8F6F3 0%, #E5E2DD 100%);
+            background: linear-gradient(135deg, var(--warm-white) 0%, var(--warm-gray-light) 100%);
             padding: 120px 0 60px;
             text-align: center;
         }
 
         .research-badge {
-            background: #C00000;
+            background: var(--primary-red);
             color: white;
             padding: 8px 16px;
             border-radius: 20px;
@@ -232,12 +241,12 @@
             font-size: 3.5rem;
             font-weight: 600;
             margin-bottom: 30px;
-            color: #404040;
+            color: var(--deep-charcoal);
             line-height: 1.2;
         }
 
         .highlight {
-            color: #C00000;
+            color: var(--primary-red);
         }
 
         /* Table of Contents */
@@ -256,7 +265,7 @@
             font-size: 2rem;
             font-weight: 600;
             margin-bottom: 30px;
-            color: #404040;
+            color: var(--deep-charcoal);
         }
 
         .toc-list {
@@ -269,7 +278,7 @@
 
         .toc-list a {
             text-decoration: none;
-            color: #6B6B6B;
+            color: var(--warm-gray-dark);
             display: block;
             padding: 8px 15px;
             border-left: 3px solid transparent;
@@ -277,9 +286,9 @@
         }
 
         .toc-list a:hover {
-            color: #C00000;
-            border-left-color: #C00000;
-            background: #F8F6F3;
+            color: var(--primary-red);
+            border-left-color: var(--primary-red);
+            background: var(--warm-white);
         }
 
         /* Content Sections */
@@ -292,7 +301,7 @@
         }
 
         .content-section.gray {
-            background: #F8F6F3;
+            background: var(--warm-white);
         }
 
         .content-container {
@@ -305,7 +314,7 @@
             font-size: 2.5rem;
             font-weight: 600;
             margin-bottom: 30px;
-            color: #404040;
+            color: var(--deep-charcoal);
         }
 
         .content-container h2 {
@@ -313,7 +322,7 @@
             font-size: 2rem;
             font-weight: 600;
             margin: 50px 0 25px;
-            color: #C00000;
+            color: var(--primary-red);
         }
 
         .content-container h3 {
@@ -321,7 +330,7 @@
             font-size: 1.5rem;
             font-weight: 600;
             margin: 40px 0 20px;
-            color: #404040;
+            color: var(--deep-charcoal);
         }
 
         .content-container h4 {
@@ -329,18 +338,18 @@
             font-size: 1.2rem;
             font-weight: 600;
             margin: 30px 0 15px;
-            color: #404040;
+            color: var(--deep-charcoal);
         }
 
         .content-container p {
             margin-bottom: 20px;
-            color: #6B6B6B;
+            color: var(--warm-gray-dark);
             line-height: 1.7;
             font-size: 1rem;
         }
 
         .content-container strong {
-            color: #404040;
+            color: var(--deep-charcoal);
             font-weight: 600;
         }
 
@@ -350,7 +359,7 @@
 
         /* Special Content Boxes */
         .key-insight {
-            background: #C00000;
+            background: var(--primary-red);
             color: white;
             padding: 25px;
             border-radius: 8px;
@@ -367,32 +376,32 @@
         }
 
         .research-finding {
-            background: #F8F6F3;
-            border-left: 4px solid #C00000;
+            background: var(--warm-white);
+            border-left: 4px solid var(--primary-red);
             padding: 25px;
             margin: 30px 0;
         }
 
         .research-finding h4 {
-            color: #C00000;
+            color: var(--primary-red);
             margin-bottom: 15px;
         }
 
         .strategy-box {
             background: white;
-            border: 2px solid #E5E2DD;
+            border: 2px solid var(--warm-gray-light);
             padding: 25px;
             border-radius: 8px;
             margin: 30px 0;
         }
 
         .strategy-box h4 {
-            color: #C00000;
+            color: var(--primary-red);
             margin-bottom: 15px;
         }
 
         .case-study {
-            background: #404040;
+            background: var(--deep-charcoal);
             color: white;
             padding: 25px;
             border-radius: 8px;
@@ -405,11 +414,11 @@
         }
 
         .case-study p {
-            color: #E5E2DD;
+            color: var(--warm-gray-light);
         }
 
         .contraco-advantage {
-            background: linear-gradient(135deg, #C00000 0%, #D63E20 100%);
+            background: linear-gradient(135deg, var(--primary-red) 0%, #D63E20 100%);
             color: white;
             padding: 40px;
             border-radius: 12px;
@@ -433,7 +442,7 @@
         /* CTA Section */
         .cta-section {
             padding: 80px 0;
-            background: #404040;
+            background: var(--deep-charcoal);
             color: white;
             text-align: center;
         }
@@ -455,7 +464,7 @@
         }
 
         .cta-button {
-            background: #C00000;
+            background: var(--primary-red);
             color: white;
             text-decoration: none;
             font-weight: 600;
@@ -476,7 +485,7 @@
         /* Footer */
         .footer {
             background: var(--deep-charcoal);
-            color: #E5E2DD;
+            color: var(--warm-gray-light);
             padding: 50px 0 35px;
         }
 
@@ -495,7 +504,7 @@
         }
 
         .footer-links a {
-            color: #E5E2DD;
+            color: var(--warm-gray-light);
             text-decoration: none;
             font-size: 0.95rem;
         }
@@ -519,7 +528,7 @@
         }
 
         .company-info h4 {
-            color: #C00000;
+            color: var(--primary-red);
             font-size: 1.1rem;
             margin-bottom: 16px;
             font-family: 'Crimson Text', serif;
@@ -532,7 +541,7 @@
         }
 
         .imprint-section h4 {
-            color: #C00000;
+            color: var(--primary-red);
             font-size: 1rem;
             margin-bottom: 12px;
             font-family: 'Crimson Text', serif;
@@ -688,7 +697,7 @@
             <div class="container">
                 <div class="research-badge">FEATURED RESEARCH</div>
                 <h1 class="hero-title">The Psychology of AI Adoption: Why <span class="highlight">73%</span> of Digital Transformations Fail</h1>
-                <p style="max-width:760px; margin: 0 auto; font-size:1.2rem; color:#6B6B6B; line-height:1.7; padding-top:24px;">A KPI report went out to 123 managers. Their annual bonuses depended on the numbers. One line cited the Stone Louse, a fictional species that the German medical dictionary Pschyrembel carries as a joke entry. It does not exist. Not one manager questioned it. The problem was not that AI hallucinated. The problem was that format did the work reasoning should have done. After 28 years of client work, with 325 clients since 1998, including Fortune Global 500 companies, that pattern is the one contraco tracks: the failure is never in the technology. It is always in the organization around it.</p>
+                <p style="max-width:760px; margin: 0 auto; font-size:1.2rem; color:var(--warm-gray-dark); line-height:1.7; padding-top:24px;">A KPI report went out to 123 managers. Their annual bonuses depended on the numbers. One line cited the Stone Louse, a fictional species that the German medical dictionary Pschyrembel carries as a joke entry. It does not exist. Not one manager questioned it. The problem was not that AI hallucinated. The problem was that format did the work reasoning should have done. After 28 years of client work, with 325 clients since 1998, including Fortune Global 500 companies, that pattern is the one contraco tracks: the failure is never in the technology. It is always in the organization around it.</p>
             </div>
         </section>
 
