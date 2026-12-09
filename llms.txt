@@ -48,6 +48,7 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 - [Who Takes the Money When an Agent Books the Trip](https://contraco.net/agentic-travel-payment.html)
 - [Agents Are Not Buying Yet](https://contraco.net/agents-are-not-buying-yet.html)
 - [AI Adoption Research & Strategies](https://contraco.net/ai-adoption-research.html)
+- [Two Doors, One Agent. A Study of 162 Travel Sellers](https://contraco.net/ai-agent-travel-terms-study.html)
 - [When AI Agents Replace the Travel Portal](https://contraco.net/ai-agents-travel-booking.html)
 - [AI Does Not Replace Thinking](https://contraco.net/ai-cognition-essay.html)
 - [AI Strategy Framework: Pilot to Enterprise](https://contraco.net/ai-strategy-framework.html)
