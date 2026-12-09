@@ -34,6 +34,7 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 <!-- AUTO-PAGES:START -->
 - [Transformation Consulting Since 1998](https://contraco.net/about.html)
 - [Prohibit, Disclaim, Authorize. How Sellers Answer the AI Agent](https://contraco.net/agent-access-postures.html)
+- [Where the Agents Stopped: Black Friday 2026 at the Checkout](https://contraco.net/agent-checkout-black-friday-2026.html)
 - [Confirmation Is Not Authorization in Agentic Travel](https://contraco.net/agent-mandate-travel-terms.html)
 - [Agent Payment Providers Compared: Visa, Mastercard, Stripe, Adyen](https://contraco.net/agent-payment-providers-compared.html)
 - [Why Your US Agentic Checkout Breaks in Europe](https://contraco.net/agentic-checkout-europe.html)
@@ -97,6 +98,7 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 - [The Reviewer Was Already Persuaded](https://contraco.net/reviewer-already-persuaded.html)
 - [Strategic Intelligence for AI Transformation](https://contraco.net/strategic-intelligence.html)
 - [The Booking You Never Saw](https://contraco.net/the-booking-you-never-saw.html)
+- [Who Holds the Gate: Three UK Models for Agent Finance](https://contraco.net/uk-agent-finance-models.html)
 - [Vendor Selection Mastery](https://contraco.net/vendor-selection-mastery.html)
 - [Agentic Commerce Liability](https://contraco.net/who-audits-the-ai-agent.html)
 <!-- AUTO-PAGES:END -->
