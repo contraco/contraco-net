@@ -33,8 +33,8 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 
 <!-- AUTO-PAGES:START -->
 - [Transformation Consulting Since 1998](https://contraco.net/about.html)
-- [Prohibit, Disclaim, Authorise. How Sellers Answer the AI Agent](https://contraco.net/agent-access-postures.html)
-- [Confirmation Is Not Authorisation in Agentic Travel](https://contraco.net/agent-mandate-travel-terms.html)
+- [Prohibit, Disclaim, Authorize. How Sellers Answer the AI Agent](https://contraco.net/agent-access-postures.html)
+- [Confirmation Is Not Authorization in Agentic Travel](https://contraco.net/agent-mandate-travel-terms.html)
 - [Agent Payment Providers Compared: Visa, Mastercard, Stripe, Adyen](https://contraco.net/agent-payment-providers-compared.html)
 - [Why Your US Agentic Checkout Breaks in Europe](https://contraco.net/agentic-checkout-europe.html)
 - [Agentic Commerce Consulting](https://contraco.net/agentic-commerce-consulting.html)
@@ -75,7 +75,7 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 - [GDPR Is Not Your Biggest Legal Risk](https://contraco.net/european-entry-4-legal-risk.html)
 - [When to Enter Germany vs. When to Enter the UK First](https://contraco.net/european-entry-5-germany-or-uk-first.html)
 - [The Distribution Partner Illusion](https://contraco.net/european-entry-6-distribution-partner-illusion.html)
-- [Localisation Is Not Translation](https://contraco.net/european-entry-7-localisation-not-translation.html)
+- [Localization Is Not Translation](https://contraco.net/european-entry-7-localisation-not-translation.html)
 - [The Brussels Variable](https://contraco.net/european-entry-8-brussels-variable.html)
 - [Why European Expansion Stalls in Year Two](https://contraco.net/european-entry-9-year-two-stall.html)
 - [European Market Entry for US Tech](https://contraco.net/european-entry.html)
