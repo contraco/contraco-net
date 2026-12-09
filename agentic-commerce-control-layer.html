@@ -303,33 +303,33 @@
                     <!-- Layer model diagram -->
                     <div class="figure-block" style="margin-top: 36px;">
                         <svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:0 auto;" aria-label="Agentic commerce layer model">
-                            <rect width="640" height="320" fill="#F8F6F3" rx="8"/>
+                            <rect width="640" height="320" rx="8" style="fill: var(--warm-white);"/>
                             <!-- Layer 1: AI Agent -->
-                            <rect x="40" y="24" width="560" height="52" rx="6" fill="#C00000"/>
+                            <rect x="40" y="24" width="560" height="52" rx="6" style="fill: var(--primary-red);"/>
                             <text x="320" y="46" text-anchor="middle" font-family="Lato,sans-serif" font-size="13" font-weight="700" fill="white">AI Agent</text>
                             <text x="320" y="63" text-anchor="middle" font-family="Lato,sans-serif" font-size="11" fill="rgba(255,255,255,0.85)">Identity, instructions, mandate scope</text>
                             <!-- Arrow -->
-                            <line x1="320" y1="76" x2="320" y2="98" stroke="#A8A5A0" stroke-width="2" marker-end="url(#arr2)"/>
+                            <line x1="320" y1="76" x2="320" y2="98" stroke-width="2" marker-end="url(#arr2)" style="stroke: var(--warm-gray-medium);"/>
                             <!-- Layer 2: Control Layer (highlighted) -->
-                            <rect x="40" y="98" width="560" height="64" rx="6" fill="#404040" stroke="#C00000" stroke-width="2"/>
+                            <rect x="40" y="98" width="560" height="64" rx="6" stroke-width="2" style="fill: var(--deep-charcoal); stroke: var(--primary-red);"/>
                             <text x="320" y="124" text-anchor="middle" font-family="Lato,sans-serif" font-size="14" font-weight="700" fill="white">Control Layer</text>
                             <text x="320" y="142" text-anchor="middle" font-family="Lato,sans-serif" font-size="11" fill="rgba(255,255,255,0.85)">Authorization policy · Audit log · Dispute resolution · Settlement rules</text>
-                            <text x="320" y="156" text-anchor="middle" font-family="Lato,sans-serif" font-size="10" font-style="italic" fill="#C00000">The unclaimed neutral position</text>
+                            <text x="320" y="156" text-anchor="middle" font-family="Lato,sans-serif" font-size="10" font-style="italic" style="fill: var(--primary-red);">The unclaimed neutral position</text>
                             <!-- Arrow -->
-                            <line x1="320" y1="162" x2="320" y2="184" stroke="#A8A5A0" stroke-width="2" marker-end="url(#arr2)"/>
+                            <line x1="320" y1="162" x2="320" y2="184" stroke-width="2" marker-end="url(#arr2)" style="stroke: var(--warm-gray-medium);"/>
                             <!-- Layer 3: Payment Rails -->
-                            <rect x="40" y="184" width="560" height="52" rx="6" fill="#E5E2DD"/>
-                            <text x="320" y="205" text-anchor="middle" font-family="Lato,sans-serif" font-size="13" font-weight="700" fill="#404040">Payment Rails</text>
-                            <text x="320" y="222" text-anchor="middle" font-family="Lato,sans-serif" font-size="11" fill="#6B6B6B">Visa · Mastercard · AP2 · Multi-rail settlement</text>
+                            <rect x="40" y="184" width="560" height="52" rx="6" style="fill: var(--warm-gray-light);"/>
+                            <text x="320" y="205" text-anchor="middle" font-family="Lato,sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Payment Rails</text>
+                            <text x="320" y="222" text-anchor="middle" font-family="Lato,sans-serif" font-size="11" style="fill: var(--warm-gray-dark);">Visa · Mastercard · AP2 · Multi-rail settlement</text>
                             <!-- Arrow -->
-                            <line x1="320" y1="236" x2="320" y2="258" stroke="#A8A5A0" stroke-width="2" marker-end="url(#arr2)"/>
+                            <line x1="320" y1="236" x2="320" y2="258" stroke-width="2" marker-end="url(#arr2)" style="stroke: var(--warm-gray-medium);"/>
                             <!-- Layer 4: ERP Posting -->
-                            <rect x="40" y="258" width="560" height="42" rx="6" fill="#E5E2DD"/>
-                            <text x="320" y="276" text-anchor="middle" font-family="Lato,sans-serif" font-size="13" font-weight="700" fill="#404040">ERP / Back-Office Posting</text>
-                            <text x="320" y="292" text-anchor="middle" font-family="Lato,sans-serif" font-size="11" fill="#6B6B6B">SAP AI Agent Hub · Reconciliation · Compliance record</text>
+                            <rect x="40" y="258" width="560" height="42" rx="6" style="fill: var(--warm-gray-light);"/>
+                            <text x="320" y="276" text-anchor="middle" font-family="Lato,sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">ERP / Back-Office Posting</text>
+                            <text x="320" y="292" text-anchor="middle" font-family="Lato,sans-serif" font-size="11" style="fill: var(--warm-gray-dark);">SAP AI Agent Hub · Reconciliation · Compliance record</text>
                             <defs>
                                 <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-                                    <path d="M0,0 L0,6 L8,3 z" fill="#A8A5A0"/>
+                                    <path d="M0,0 L0,6 L8,3 z" style="fill: var(--warm-gray-medium);"/>
                                 </marker>
                             </defs>
                         </svg>
