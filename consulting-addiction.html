@@ -422,6 +422,17 @@
             .lang-link { padding: 4px 5px; }
         }
     </style>
+    <style>
+        /* Tablet menu, 2026-12-09. Below 1100 px the main menu folds into the menu button, Frank's ruling of 2026-12-09. */
+        .mnav-toggle { display: none; background: none; border: none; font-size: 1.5rem; line-height: 1; padding: 8px; cursor: pointer; color: var(--deep-charcoal); }
+        @media (min-width: 1100px) { .nav-menu .nav-link { white-space: nowrap; } }
+        @media (max-width: 1099px) {
+            .mnav-toggle, .menu-toggle { display: block !important; }
+            .nav-menu { display: none !important; }
+            body.mnav-open .nav-menu, .nav-menu.active { display: flex !important; flex-direction: column; align-items: flex-start; gap: 16px; position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: 20px 24px; list-style: none; background: var(--warm-white); box-shadow: 0 8px 30px rgba(0,0,0,0.08); z-index: 1001; }
+            body.mnav-open .nav-menu ul, .nav-menu.active ul { display: flex !important; flex-direction: column; gap: 16px; margin: 0; padding: 0; }
+        }
+    </style>
 </head>
 <body>
     <nav class="navbar">
@@ -431,6 +442,17 @@
                 <span class="logo-fallback">contraco</span>
             </a>
             <div style="display: flex; align-items: center;">
+                <button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()">&#9776;</button>
+                <script>
+                function toggleMenu() {
+                    var open = document.body.classList.toggle('mnav-open');
+                    var b = document.querySelector('.mnav-toggle');
+                    if (b) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+                }
+                document.addEventListener('click', function (e) {
+                    if (e.target.closest && e.target.closest('.nav-menu a')) { document.body.classList.remove('mnav-open'); }
+                });
+            </script>
                 <ul class="nav-menu">
                     <li><a href="https://contraco.net/" class="nav-link">Home</a></li>
                     <li><a href="https://contraco.net/#services" class="nav-link">Services</a></li>
