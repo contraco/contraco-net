@@ -82,7 +82,7 @@
             "description": "Eight questions on what you intend to delegate to an AI agent and whether the mandate behind it would hold. The result is the distance between the two.",
             "inLanguage": "en",
             "datePublished": "2026-09-20",
-            "dateModified": "2026-11-29",
+            "dateModified": "2026-12-09",
             "isPartOf": {
                 "@type": "WebSite",
                 "@id": "https://contraco.net/#website",
@@ -966,8 +966,8 @@
         <section class="content-section white">
             <div class="container">
                 <h2 class="section-title">What this measures</h2>
-                <p class="body-text">Most agentic commerce readiness is assessed as a single score, which hides the thing that actually decides exposure. Delegation and control are two separate quantities, and what matters is the distance between them. An organisation planning very little and governing nothing is in a different position from one planning a great deal and governing nothing, even though both would score zero on control.</p>
-                <p class="body-text">The first two questions establish what you intend to delegate. The next five establish whether the chain that would make those purchases attributable is in place. The eighth asks whether the sellers your agents would buy from admit agents at all. It does not change the result. It adds the risk that no chain on your side can cover. A chain is only as strong as its weakest link, so the chain score is the minimum of the five rather than the average. An organisation with four perfect links and one absent one has an absent chain.</p>
+                <p class="body-text">Most agentic commerce readiness is assessed as a single score, which hides the thing that actually decides exposure. Delegation and control are two separate quantities, and what matters is the distance between them. An organization planning very little and governing nothing is in a different position from one planning a great deal and governing nothing, even though both would score zero on control.</p>
+                <p class="body-text">The first two questions establish what you intend to delegate. The next five establish whether the chain that would make those purchases attributable is in place. The eighth asks whether the sellers your agents would buy from admit agents at all. It does not change the result. It adds the risk that no chain on your side can cover. A chain is only as strong as its weakest link, so the chain score is the minimum of the five rather than the average. An organization with four perfect links and one absent one has an absent chain.</p>
                 <p class="body-text">The five links are definition, enforcement, reconstruction, exception ownership and revocation. They run in that order because each one depends on the one before it. There is no point enforcing a limit nobody has written down, and no point owning an exception you cannot reconstruct.</p>
                 <p class="dx-note">Nothing you enter leaves your browser. There is no form, no submission, no cookie and no storage. The result is calculated on this page and disappears when you close the tab.</p>
             </div>
@@ -995,7 +995,7 @@
         <section class="content-section white">
             <div class="container">
                 <h2 class="section-title">Where the five links come from</h2>
-                <p class="body-text">The chain is drawn from the argument set out across the agentic commerce work on this site. Definition and enforcement come from <a href="https://contraco.net/agentic-commerce-control-layer.html">the control layer</a>, which is the layer above payment where what an agent may consider and may commit is actually decided. Reconstruction and exception ownership come from <a href="https://contraco.net/who-audits-the-ai-agent.html">the liability question</a>, where a purchase that cannot be traced to an authorisation has nothing to attribute it to.</p>
+                <p class="body-text">The chain is drawn from the argument set out across the agentic commerce work on this site. Definition and enforcement come from <a href="https://contraco.net/agentic-commerce-control-layer.html">the control layer</a>, which is the layer above payment where what an agent may consider and may commit is actually decided. Reconstruction and exception ownership come from <a href="https://contraco.net/who-audits-the-ai-agent.html">the liability question</a>, where a purchase that cannot be traced to an authorization has nothing to attribute it to.</p>
                 <p class="body-text">The levels of delegation in the first two questions follow <a href="https://contraco.net/framework-agentic-commerce.html">the six level framework</a>. The governance framing that holds all of it together is set out in <a href="https://contraco.net/agentic-commerce-governance.html">agentic commerce governance</a>, and the questions buyers actually ask are answered directly in <a href="https://contraco.net/faq.html">the FAQ</a>. The eighth question draws on <a href="https://contraco.net/agent-access-postures.html">how sellers answer the AI agent</a>.</p>
             </div>
         </section>
@@ -1153,12 +1153,12 @@
         },
         {
             id: 'q5',
-            legend: 'Reconstruction. Take last month\'s largest agent-assisted purchase. How long to show which authorisation permitted it?',
+            legend: 'Reconstruction. Take last month\'s largest agent-assisted purchase. How long to show which authorization permitted it?',
             options: [
                 { v: 0, t: 'It cannot be shown.' },
                 { v: 1, t: 'Days, by reconstructing from several systems.' },
                 { v: 2, t: 'Hours, from one system.' },
-                { v: 3, t: 'Immediately. The transaction carries its authorisation.' }
+                { v: 3, t: 'Immediately. The transaction carries its authorization.' }
             ]
         },
         {
@@ -1225,7 +1225,7 @@
         unbacked: {
             name: 'Unbacked',
             headline: 'What you plan to delegate could not be reconstructed or defended.',
-            body: 'You intend agents to [target], and the chain sits at [chain] because of [link]. At that distance the question is not whether something goes wrong but what you would be able to show when it does. Purchases made under this configuration cannot be traced to an authorisation, which means the commitment gets disputed on its facts rather than on its terms. The gap is [n] levels, and it does not close in the order you might expect. Definition and enforcement come before autonomy, not after.'
+            body: 'You intend agents to [target], and the chain sits at [chain] because of [link]. At that distance the question is not whether something goes wrong but what you would be able to show when it does. Purchases made under this configuration cannot be traced to an authorization, which means the commitment gets disputed on its facts rather than on its terms. The gap is [n] levels, and it does not close in the order you might expect. Definition and enforcement come before autonomy, not after.'
         },
         ready: {
             name: 'Ready',
@@ -1239,8 +1239,8 @@
         },
         unprovable: {
             name: 'Unprovable',
-            headline: 'You cannot show what was authorised.',
-            body: 'At the level of delegation you are planning, attribution runs through the configuration set in advance. If a transaction cannot be traced back to the authorisation that permitted it, there is nothing to attribute it to. Every other link matters less than this one, because each of them is proven by the same record. Start here.'
+            headline: 'You cannot show what was authorized.',
+            body: 'At the level of delegation you are planning, attribution runs through the configuration set in advance. If a transaction cannot be traced back to the authorization that permitted it, there is nothing to attribute it to. Every other link matters less than this one, because each of them is proven by the same record. Start here.'
         },
         observer: {
             name: 'Observer',
@@ -1417,10 +1417,10 @@
 
         if (T >= 3 && a.q8 !== 1) {
             html += '<p class="dx-sub">Seller risk</p>';
-            html += '<p class="dx-body">Your result describes your own mandate chain. It does not bind the seller. Where the terms of the seller are silent on agents or exclude them, the seller keeps the discretion to cancel the purchase, block access or charge for an unrecognised intermediary, however sound your chain is. You remain bound by every declaration your agent makes in either case. What changes with admission on written terms is that the seller recognises the agent and its limits in advance.'
+            html += '<p class="dx-body">Your result describes your own mandate chain. It does not bind the seller. Where the terms of the seller are silent on agents or exclude them, the seller keeps the discretion to cancel the purchase, block access or charge for an unrecognized intermediary, however sound your chain is. You remain bound by every declaration your agent makes in either case. What changes with admission on written terms is that the seller recognizes the agent and its limits in advance.'
                 + (a.q8 === 3 ? ' Their terms exclude agents, so your agent would be acting against terms you have accepted, which is a breach of contract on your side.' : '')
                 + '</p>';
-            html += '<p class="dx-body">How sellers answer the agent today is set out in <a href="https://contraco.net/agent-access-postures.html">Prohibit, Disclaim, Authorise</a>.</p>';
+            html += '<p class="dx-body">How sellers answer the agent today is set out in <a href="https://contraco.net/agent-access-postures.html">Prohibit, Disclaim, Authorize</a>.</p>';
         }
 
         html += '</div>';
