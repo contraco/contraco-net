@@ -100,6 +100,7 @@
 
         /* CSS Variables - Standard across all pages */
         :root {
+            --pure-white: #FFFFFF;
             /* Brand Colors */
             --primary-red: #C00000;
             --deep-charcoal: #404040;
@@ -277,7 +278,7 @@
         /* Hero Section */
         .hero-section {
             background: linear-gradient(135deg, rgba(192, 0, 0, 0.9) 0%, var(--primary-red) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 80px 0;
             text-align: center;
             position: relative;
@@ -302,7 +303,7 @@
 
         .leadership-badge {
             background: rgba(255, 255, 255, 0.2);
-            color: white;
+            color: var(--pure-white);
             padding: 8px 16px;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -358,7 +359,7 @@
         .challenge-number {
             font-size: 2.5rem;
             font-weight: 700;
-            color: white;
+            color: var(--pure-white);
             margin-bottom: 8px;
             font-family: var(--font-serif);
         }
@@ -375,7 +376,7 @@
         }
 
         .content-section.white {
-            background: white;
+            background: var(--pure-white);
         }
 
         .content-section.gray {
@@ -435,25 +436,25 @@
         /* Special Content Boxes */
         .leadership-insight {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 30px;
             border-radius: 8px;
             margin: 40px 0;
         }
 
         .leadership-insight h4 {
-            color: white;
+            color: var(--pure-white);
             margin-bottom: 15px;
             font-size: 1.2rem;
         }
 
         .leadership-insight p {
-            color: white;
+            color: var(--pure-white);
             margin: 0;
         }
 
         .psychological-framework {
-            background: white;
+            background: var(--pure-white);
             border: 2px solid var(--warm-gray-light);
             padding: 30px;
             border-radius: 8px;
@@ -495,7 +496,7 @@
         }
 
         .competency-card {
-            background: white;
+            background: var(--pure-white);
             padding: 30px;
             border-radius: 12px;
             border-left: 5px solid var(--primary-red);
@@ -518,7 +519,7 @@
             justify-content: center;
             margin-bottom: 20px;
             font-size: 1.3rem;
-            color: white;
+            color: var(--pure-white);
         }
 
         .competency-title {
@@ -556,7 +557,7 @@
         }
 
         .stage-item {
-            background: white;
+            background: var(--pure-white);
             padding: 30px;
             border-radius: 8px;
             border-left: 4px solid var(--primary-red);
@@ -578,7 +579,7 @@
 
         .stage-number {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             width: 40px;
             height: 40px;
             border-radius: 50%;
@@ -626,7 +627,7 @@
         }
 
         .resistance-card {
-            background: white;
+            background: var(--pure-white);
             padding: 25px;
             border-radius: 8px;
             border-left: 4px solid var(--primary-red);
@@ -662,7 +663,7 @@
         /* Success Metrics */
         .leadership-metrics {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             padding: 50px 0;
             margin: 60px 0;
             border-radius: 12px;
@@ -672,7 +673,7 @@
             font-family: var(--font-serif);
             font-size: 2.2rem;
             text-align: center;
-            color: white;
+            color: var(--pure-white);
             margin-bottom: 40px;
         }
 
@@ -722,7 +723,7 @@
         }
 
         .roadmap-phase {
-            background: white;
+            background: var(--pure-white);
             margin-bottom: 25px;
             border-radius: 12px;
             overflow: hidden;
@@ -737,7 +738,7 @@
 
         .roadmap-header {
             background: linear-gradient(135deg, var(--primary-red) 0%, rgba(192, 0, 0, 0.8) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 20px 30px;
             display: flex;
             justify-content: space-between;
@@ -786,7 +787,7 @@
         /* CTA Section */
         .cta-section {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             text-align: center;
             padding: 80px 0;
         }
@@ -795,7 +796,7 @@
             font-family: var(--font-serif);
             font-size: 2.5rem;
             margin-bottom: 20px;
-            color: white;
+            color: var(--pure-white);
         }
 
         .cta-text {
@@ -812,7 +813,7 @@
             align-items: center;
             gap: 12px;
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 18px 36px;
             text-decoration: none;
             border-radius: 4px;
@@ -839,7 +840,7 @@
             transform: translateY(-2px);
             box-shadow: 0 12px 35px rgba(234, 68, 37, 0.3);
             background: #D63E20;
-            color: white;
+            color: var(--pure-white);
             text-decoration: none;
         }
 
@@ -1459,19 +1460,19 @@
                 
                 <div class="metrics-grid">
                     <div class="metric-item">
-                        <div class="metric-value" style="color: white;">5x</div>
+                        <div class="metric-value" style="color: var(--pure-white);">5x</div>
                         <div class="metric-label">Higher Success with Psychology-Informed Leadership</div>
                     </div>
                     <div class="metric-item">
-                        <div class="metric-value" style="color: white;">78%</div>
+                        <div class="metric-value" style="color: var(--pure-white);">78%</div>
                         <div class="metric-label">Employee Satisfaction with Change Process</div>
                     </div>
                     <div class="metric-item">
-                        <div class="metric-value" style="color: white;">65%</div>
+                        <div class="metric-value" style="color: var(--pure-white);">65%</div>
                         <div class="metric-label">Faster Adoption Rates</div>
                     </div>
                     <div class="metric-item">
-                        <div class="metric-value" style="color: white;">4.2x</div>
+                        <div class="metric-value" style="color: var(--pure-white);">4.2x</div>
                         <div class="metric-label">ROI Improvement</div>
                     </div>
                 </div>

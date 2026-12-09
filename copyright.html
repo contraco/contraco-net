@@ -111,6 +111,7 @@
     <style>
         /* CSS Variables - Standard across all contraco pages */
         :root {
+            --pure-white: #FFFFFF;
             /* Brand Colors */
             --primary-red: #C00000;
             --deep-charcoal: #404040;
@@ -263,7 +264,7 @@
         }
 
         .content-wrapper {
-            background: white;
+            background: var(--pure-white);
             margin: 40px 0;
             border-radius: 12px;
             box-shadow: var(--shadow-medium);
@@ -272,7 +273,7 @@
 
         .page-header {
             background: linear-gradient(135deg, var(--primary-red) 0%, #d63e20 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 60px 0;
             text-align: center;
         }
@@ -345,7 +346,7 @@
 
         .contact-box {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             padding: 40px;
             border-radius: 12px;
             margin: 40px 0;
@@ -400,7 +401,7 @@
             align-items: center;
             gap: 8px;
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 12px 24px;
             text-decoration: none;
             border-radius: 6px;
@@ -413,7 +414,7 @@
             background: #d63e20;
             transform: translateY(-2px);
             box-shadow: var(--shadow-medium);
-            color: white;
+            color: var(--pure-white);
             text-decoration: none;
         }
 

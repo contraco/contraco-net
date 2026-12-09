@@ -131,6 +131,7 @@
         }
 
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-white: #F8F6F3;
@@ -302,7 +303,7 @@
         .hero-label {
             display: inline-block;
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             font-size: 0.8rem;
             font-weight: 600;
             letter-spacing: 0.08em;
@@ -335,7 +336,7 @@
         }
 
         .article-section.white {
-            background: white;
+            background: var(--pure-white);
         }
 
         .article-section.gray {
@@ -375,7 +376,7 @@
 
         /* Closing Section */
         .closing-section {
-            background: white;
+            background: var(--pure-white);
             padding: 80px 0;
             border-top: 3px solid var(--primary-red);
         }
@@ -383,7 +384,7 @@
         /* CTA Section */
         .cta-section {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             text-align: center;
             padding: 80px 0;
         }
@@ -393,7 +394,7 @@
             font-size: clamp(1.8rem, 4vw, 2.5rem);
             font-weight: 600;
             margin-bottom: 20px;
-            color: white;
+            color: var(--pure-white);
         }
 
         .cta-description {
@@ -411,7 +412,7 @@
             align-items: center;
             gap: 10px;
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 16px 36px;
             text-decoration: none;
             border-radius: 4px;
@@ -423,7 +424,7 @@
         .cta-button:hover {
             background: #D63E20;
             transform: translateY(-2px);
-            color: white;
+            color: var(--pure-white);
             text-decoration: none;
         }
 
@@ -568,10 +569,10 @@
     <style>
         /* Page-specific, client-work */
         .table-wrap { overflow-x: auto; margin: 32px 0; }
-        .audit-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.5; background: white; }
+        .audit-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.5; background: var(--pure-white); }
         .audit-table caption { text-align: left; font-size: 0.85rem; color: var(--warm-gray-dark); font-style: italic; margin-bottom: 10px; }
         .audit-table th, .audit-table td { border-bottom: 1px solid var(--warm-gray-light); padding: 10px 12px; text-align: left; vertical-align: top; }
-        .audit-table thead th { background: var(--deep-charcoal); color: white; font-weight: 600; }
+        .audit-table thead th { background: var(--deep-charcoal); color: var(--pure-white); font-weight: 600; }
         .case-facts { margin: 24px 0 8px; border-left: 3px solid var(--primary-red); padding-left: 20px; }
         .case-facts dt { font-family: var(--font-sans); font-weight: 700; color: var(--deep-charcoal); margin-top: 16px; }
         .case-facts dt:first-child { margin-top: 0; }

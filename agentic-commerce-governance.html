@@ -126,6 +126,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-white: #F8F6F3;
@@ -166,13 +167,13 @@
         /* Hero */
         .hero-section { background: linear-gradient(135deg, var(--warm-white) 0%, var(--warm-gray-light) 100%); padding: 120px 0 80px; text-align: center; }
         .hero-content { max-width: 900px; margin: 0 auto; }
-        .hero-label { display: inline-block; background: var(--primary-red); color: white; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; padding: 6px 16px; border-radius: 20px; margin-bottom: 24px; text-transform: uppercase; }
+        .hero-label { display: inline-block; background: var(--primary-red); color: var(--pure-white); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; padding: 6px 16px; border-radius: 20px; margin-bottom: 24px; text-transform: uppercase; }
         .hero-title { font-family: var(--font-serif); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 600; margin-bottom: 24px; color: var(--deep-charcoal); line-height: 1.2; }
         .hero-standfirst { font-size: 1.2rem; color: var(--warm-gray-dark); line-height: 1.7; max-width: 750px; margin: 0 auto 24px; }
 
         /* Article Sections */
         .article-section { padding: 80px 0; }
-        .article-section.white { background: white; }
+        .article-section.white { background: var(--pure-white); }
         .article-section.gray { background: var(--warm-gray-light); }
         .article-container { max-width: 760px; margin: 0 auto; }
         .section-h2 { font-family: var(--font-serif); font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 600; color: var(--deep-charcoal); margin-bottom: 28px; line-height: 1.3; }
@@ -185,9 +186,9 @@
 
         /* CTA Section */
         .cta-section { background: var(--primary-red); padding: 80px 0; text-align: center; }
-        .cta-title { font-family: var(--font-serif); font-size: 2.4rem; font-weight: 600; color: white; margin-bottom: 20px; }
+        .cta-title { font-family: var(--font-serif); font-size: 2.4rem; font-weight: 600; color: var(--pure-white); margin-bottom: 20px; }
         .cta-description { font-size: 1.1rem; color: rgba(255, 255, 255, 0.88); max-width: 560px; margin: 0 auto 40px; line-height: 1.7; }
-        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 36px; border-radius: 4px; font-size: 1rem; font-weight: 600; text-decoration: none; transition: var(--transition-fast); background: white; color: var(--primary-red); }
+        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 36px; border-radius: 4px; font-size: 1rem; font-weight: 600; text-decoration: none; transition: var(--transition-fast); background: var(--pure-white); color: var(--primary-red); }
         .btn:hover { background: var(--warm-gray-light); transform: translateY(-2px); }
 
         /* Footer */
@@ -209,10 +210,10 @@
         .trademark-notice { margin-top: 8px; font-size: 0.8rem; opacity: 0.8; }
 
         /* Diagram, worked example and sources, added 2026-10-14 */
-        .figure-block { background: white; border: 1px solid var(--warm-gray-light); border-radius: 8px; padding: 32px; margin: 36px 0 32px; overflow-x: auto; }
+        .figure-block { background: var(--pure-white); border: 1px solid var(--warm-gray-light); border-radius: 8px; padding: 32px; margin: 36px 0 32px; overflow-x: auto; }
         .figure-caption { font-size: 0.85rem; color: var(--warm-gray-dark); text-align: center; margin-top: 16px; font-style: italic; }
         .example-table-wrap { margin: 32px 0 0; overflow-x: auto; }
-        .example-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.6; color: var(--deep-charcoal); background: white; }
+        .example-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.6; color: var(--deep-charcoal); background: var(--pure-white); }
         .example-table caption { caption-side: top; text-align: left; font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; margin-bottom: 12px; color: var(--deep-charcoal); }
         .example-table th, .example-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--warm-gray-light); }
         .example-table thead th { background: var(--warm-gray-light); font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
@@ -376,18 +377,18 @@
                             <!-- Row 1: order of events -->
                             <text x="20" y="26" text-anchor="start" font-family="Lato, sans-serif" font-size="11" font-weight="600" style="fill: var(--deep-charcoal);">Order of events</text>
                             <rect x="20" y="36" width="164" height="64" rx="6" style="fill: var(--deep-charcoal);"/>
-                            <text x="102.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: white;">Configuration</text>
-                            <text x="102.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: white;">the person configures</text>
+                            <text x="102.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--pure-white);">Configuration</text>
+                            <text x="102.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--pure-white);">the person configures</text>
                             <line x1="186" y1="68" x2="209" y2="68" style="stroke: var(--warm-gray-medium); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="212" y="36" width="164" height="64" rx="6" style="fill: white; stroke: var(--warm-gray-medium); stroke-width: 1;"/>
+                            <rect x="212" y="36" width="164" height="64" rx="6" style="fill: var(--pure-white); stroke: var(--warm-gray-medium); stroke-width: 1;"/>
                             <text x="294.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Frame</text>
                             <text x="294.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">scope set in advance</text>
                             <line x1="378" y1="68" x2="401" y2="68" style="stroke: var(--warm-gray-medium); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="404" y="36" width="164" height="64" rx="6" style="fill: white; stroke: var(--warm-gray-medium); stroke-width: 1;"/>
+                            <rect x="404" y="36" width="164" height="64" rx="6" style="fill: var(--pure-white); stroke: var(--warm-gray-medium); stroke-width: 1;"/>
                             <text x="486.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Agent acts</text>
                             <text x="486.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">inside the frame</text>
                             <line x1="570" y1="68" x2="593" y2="68" style="stroke: var(--warm-gray-medium); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="596" y="36" width="164" height="64" rx="6" style="fill: white; stroke: var(--warm-gray-medium); stroke-width: 1;"/>
+                            <rect x="596" y="36" width="164" height="64" rx="6" style="fill: var(--pure-white); stroke: var(--warm-gray-medium); stroke-width: 1;"/>
                             <text x="678.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Transaction</text>
                             <text x="678.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">completes the declaration</text>
                             <!-- Attribution runs backwards -->
@@ -414,21 +415,21 @@
                             <path d="M294 270 L294 290 L102 290 L102 306" style="fill: none; stroke: var(--warm-gray-medium); stroke-width: 1.5; stroke-dasharray: 4 3;" marker-end="url(#acg-arr-fwd)"/>
                             <!-- Row 4: outside the frame -->
                             <rect x="20" y="310" width="164" height="76" rx="6" style="fill: var(--primary-red);"/>
-                            <text x="102.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: white;">Outside the mandate</text>
-                            <text x="102.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: white;">answer chosen calmly,</text>
-                            <text x="102.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: white;">and only in advance</text>
+                            <text x="102.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--pure-white);">Outside the mandate</text>
+                            <text x="102.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--pure-white);">answer chosen calmly,</text>
+                            <text x="102.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--pure-white);">and only in advance</text>
                             <line x1="186" y1="348" x2="209" y2="348" style="stroke: var(--primary-red); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="212" y="310" width="164" height="76" rx="6" style="fill: white; stroke: var(--primary-red); stroke-width: 1.5;"/>
+                            <rect x="212" y="310" width="164" height="76" rx="6" style="fill: var(--pure-white); stroke: var(--primary-red); stroke-width: 1.5;"/>
                             <text x="294.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--deep-charcoal);">Fail</text>
                             <text x="294.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">the transaction,</text>
                             <text x="294.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">lose the sale</text>
                             <text x="390.0" y="352" text-anchor="middle" font-family="Lato, sans-serif" font-size="10" font-weight="400" font-style="italic" style="fill: var(--deep-charcoal);">or</text>
-                            <rect x="404" y="310" width="164" height="76" rx="6" style="fill: white; stroke: var(--primary-red); stroke-width: 1.5;"/>
+                            <rect x="404" y="310" width="164" height="76" rx="6" style="fill: var(--pure-white); stroke: var(--primary-red); stroke-width: 1.5;"/>
                             <text x="486.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--deep-charcoal);">Escalate</text>
                             <text x="486.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">to the human,</text>
                             <text x="486.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">lose the automation</text>
                             <text x="582.0" y="352" text-anchor="middle" font-family="Lato, sans-serif" font-size="10" font-weight="400" font-style="italic" style="fill: var(--deep-charcoal);">or</text>
-                            <rect x="596" y="310" width="164" height="76" rx="6" style="fill: white; stroke: var(--primary-red); stroke-width: 1.5;"/>
+                            <rect x="596" y="310" width="164" height="76" rx="6" style="fill: var(--pure-white); stroke: var(--primary-red); stroke-width: 1.5;"/>
                             <text x="678.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--deep-charcoal);">Allow</text>
                             <text x="678.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">in a wider tolerance,</text>
                             <text x="678.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">carry the liability</text>

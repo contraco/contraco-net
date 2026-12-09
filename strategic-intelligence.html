@@ -101,6 +101,7 @@
 
         /* CSS Variables - Standard across all pages */
         :root {
+            --pure-white: #FFFFFF;
             /* Brand Colors */
             --primary-red: #C00000;
             --deep-charcoal: #404040;
@@ -334,7 +335,7 @@
         }
 
         .article-card {
-            background: white;
+            background: var(--pure-white);
             border-radius: 12px;
             overflow: hidden;
             box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
@@ -350,7 +351,7 @@
 
         .article-header {
             background: linear-gradient(135deg, var(--primary-red) 0%, rgba(192, 0, 0, 0.8) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 35px 40px 30px;
             position: relative;
         }
@@ -438,7 +439,7 @@
         }
 
         .stat-item {
-            background: white;
+            background: var(--pure-white);
             padding: 20px;
             border-radius: 8px;
             border-left: 3px solid var(--primary-red);
@@ -556,7 +557,7 @@
         /* CTA Section */
         .cta-section {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             text-align: center;
             padding: 60px 0;
         }
@@ -565,7 +566,7 @@
             font-family: var(--font-serif);
             font-size: 2.2rem;
             margin-bottom: 16px;
-            color: white;
+            color: var(--pure-white);
         }
 
         .cta-text {
@@ -582,7 +583,7 @@
             align-items: center;
             gap: 12px;
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 16px 32px;
             text-decoration: none;
             border-radius: 2px;
@@ -609,7 +610,7 @@
             transform: translateY(-2px);
             box-shadow: 0 12px 35px rgba(234, 68, 37, 0.3);
             background: #D63E20;
-            color: white;
+            color: var(--pure-white);
             text-decoration: none;
         }
 
