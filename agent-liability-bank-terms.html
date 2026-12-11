@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents | contraco</title>
+
+    <link rel="canonical" href="https://contraco.net/agent-liability-bank-terms.html">
+    <link rel="entity-manifest" href="https://contraco.net/.well-known/entity-manifest.json">
+    <link rel="jwks" href="https://contraco.net/.well-known/jwks.json">
+    <meta name="robots" content="index, follow">
+
+    <!-- International SEO hreflang -->
+    <link rel="alternate" href="https://contraco.com/" hreflang="x-default" />
+    <link rel="alternate" href="https://contraco.net/agent-liability-bank-terms.html" hreflang="en" />
+
+    <!-- Fonts -->
+<style>
+@font-face { font-family: 'Crimson Text'; font-style: normal; font-weight: 400; src: url('/fonts/crimson-text-v21-latin-regular.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Crimson Text'; font-style: normal; font-weight: 600; src: url('/fonts/crimson-text-v21-latin-600.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Crimson Text'; font-style: italic; font-weight: 400; src: url('/fonts/crimson-text-v21-latin-italic.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 300; src: url('/fonts/lato-v24-latin-300.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 400; src: url('/fonts/lato-v24-latin-regular.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Lato'; font-style: italic; font-weight: 400; src: url('/fonts/lato-v24-latin-italic.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 500; src: url('/fonts/lato-v24-latin-regular.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 600; src: url('/fonts/lato-v24-latin-700.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 700; src: url('/fonts/lato-v24-latin-700.woff2') format('woff2'); font-display: swap; }
+</style>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="msapplication-TileColor" content="#C00000">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#C00000">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="US banks now treat what an outside AI agent does with a customer's login as the customer's own act. California is asking whether that is fair. The EU caps the consumer's loss by law.">
+    <meta name="keywords" content="AI agent liability, bank terms AI agent, Regulation E AI agent, PSD2 unauthorised payment, agentic payments consumer protection, agent credentials">
+    <meta name="author" content="contraco">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://contraco.net/agent-liability-bank-terms.html">
+    <meta property="og:title" content="Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents">
+    <meta property="og:description" content="US banks now treat what an outside AI agent does with a customer's login as the customer's own act. California is asking whether that is fair. The EU caps the consumer's loss by law.">
+    <meta property="og:logo" content="https://contraco.net/Logo_rectangle.svg">
+    <meta property="og:image" content="https://contraco.net/contraco_4K.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="contraco - Digital Transformation Consulting">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents">
+    <meta name="twitter:description" content="US banks now treat what an outside AI agent does with a customer's login as the customer's own act. California is asking whether that is fair. The EU caps the consumer's loss by law.">
+    <meta name="twitter:image" content="https://contraco.net/contraco_4K.png">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents",
+    "description": "US banks now treat what an outside AI agent does with a customer's login as the customer's own act. California is asking whether that is fair. The EU caps the consumer's loss by law.",
+    "url": "https://contraco.net/agent-liability-bank-terms.html",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": {
+        "@type": "Person",
+        "@id": "https://meltke.com/#person",
+        "name": "Frank Meltke",
+        "url": "https://meltke.com"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "@id": "https://contraco.net/#organization",
+        "name": "contraco",
+        "url": "https://contraco.net/"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://contraco.net/agent-liability-bank-terms.html"
+    }
+}
+</script>
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "contraco",
+            "item": "https://contraco.net/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Insights",
+            "item": "https://contraco.net/insights.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents",
+            "item": "https://contraco.net/agent-liability-bank-terms.html"
+        }
+    ]
+}
+</script>
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://contraco.net/agent-liability-bank-terms.html",
+    "name": "Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents",
+    "description": "US banks now treat what an outside AI agent does with a customer's login as the customer's own act. California is asking whether that is fair. The EU caps the consumer's loss by law.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://contraco.net/#website",
+        "name": "contraco",
+        "url": "https://contraco.net/"
+    }
+}
+</script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --pure-white: #FFFFFF;
+            --primary-red: #C00000;
+            --deep-charcoal: #404040;
+            --warm-white: #F8F6F3;
+            --warm-gray-light: #E5E2DD;
+            --warm-gray-medium: #A8A5A0;
+            --warm-gray-dark: #6B6B6B;
+            --container-max: 1200px;
+            --font-serif: 'Crimson Text', Georgia, serif;
+            --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --section-padding: 100px 0;
+            --transition-fast: all 0.3s ease;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            color: var(--deep-charcoal);
+            background-color: var(--warm-white);
+        }
+
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(248, 246, 243, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 12px 0;
+            transition: var(--transition-fast);
+        }
+
+        .nav-container {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .logo {
+            margin-left: 60px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 58px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover img {
+            transform: scale(1.05);
+        }
+
+        .logo-fallback {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-red);
+            letter-spacing: -0.02em;
+            font-family: var(--font-serif);
+            transition: var(--transition-fast);
+            display: none;
+        }
+
+        .logo.logo-failed img {
+            display: none;
+        }
+
+        .logo.logo-failed .logo-fallback {
+            display: block;
+        }
+
+        .nav-menu {
+            margin-right: 60px;
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--deep-charcoal);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-red);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--primary-red);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link.active {
+            color: var(--primary-red);
+        }
+
+        /* Language Switcher */
+        .language-switcher {
+            display: flex;
+            gap: 8px;
+            margin-left: 20px;
+        }
+
+        .lang-link {
+            text-decoration: none;
+            color: var(--warm-gray-medium);
+            font-weight: 500;
+            font-size: 0.85rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .lang-link:hover {
+            color: var(--primary-red);
+            background-color: var(--warm-white);
+        }
+
+        .lang-link.active {
+            color: var(--primary-red);
+            background-color: var(--warm-white);
+            font-weight: 600;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding-top: 100px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--warm-white) 0%, var(--warm-gray-light) 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: var(--primary-red);
+            color: var(--pure-white);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: var(--deep-charcoal);
+            line-height: 1.2;
+        }
+
+        .hero-standfirst {
+            font-size: 1.2rem;
+            color: var(--warm-gray-dark);
+            line-height: 1.7;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        /* Article Sections */
+        .article-section {
+            padding: 80px 0;
+        }
+
+        .article-section.white {
+            background: var(--pure-white);
+        }
+
+        .article-section.gray {
+            background: var(--warm-gray-light);
+        }
+
+        .article-container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .section-h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+            font-weight: 600;
+            color: var(--deep-charcoal);
+            margin-bottom: 28px;
+            line-height: 1.3;
+        }
+
+        .article-p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--deep-charcoal);
+            margin-bottom: 20px;
+        }
+
+        .article-p a {
+            color: var(--primary-red);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .article-p a:hover {
+            text-decoration: underline;
+        }
+
+        /* Closing Section */
+        .closing-section {
+            background: var(--pure-white);
+            padding: 80px 0;
+            border-top: 3px solid var(--primary-red);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--deep-charcoal);
+            color: var(--pure-white);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .cta-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: var(--pure-white);
+        }
+
+        .cta-description {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary-red);
+            color: var(--pure-white);
+            padding: 16px 36px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition-fast);
+        }
+
+        .cta-button:hover {
+            background: #D63E20;
+            transform: translateY(-2px);
+            color: var(--pure-white);
+            text-decoration: none;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--deep-charcoal);
+            color: var(--warm-gray-light);
+            padding: 50px 0 35px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 50px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            color: var(--warm-gray-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-red);
+        }
+
+        .footer-privacy-links {
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+
+        .footer-privacy-links a {
+            color: var(--warm-gray-medium);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-privacy-links a:hover {
+            color: var(--primary-red);
+        }
+
+        .company-info h4 {
+            color: var(--primary-red);
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+            font-family: var(--font-serif);
+        }
+
+        .company-info p {
+            margin-bottom: 8px;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .company-info strong {
+            color: var(--warm-gray-light);
+        }
+
+        .imprint-section h4 {
+            color: var(--primary-red);
+            font-size: 1rem;
+            margin-bottom: 12px;
+            font-family: var(--font-serif);
+        }
+
+        .imprint-details {
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+
+        .imprint-details p {
+            margin-bottom: 6px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 25px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        .trademark-notice {
+            margin-top: 8px;
+            font-size: 0.8rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .container,
+            .nav-container {
+                padding: 0 20px;
+            }
+
+            .logo {
+                margin-left: 20px;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+    <style>
+        /* Fliesstextlinks ohne eigene Klasse in Markenfarbe, 2026-10-03. Null-Spezifitaet, greift nur, wo kein anderes Seitenstyling die Linkfarbe setzt. */
+        :where(body) :where(a:not([class])) { color: var(--primary-red); }
+        :where(.cta-section, .leadership-insight, .change-challenge, .insight-box, footer) :where(a:not([class])) { color: inherit; }
+        /* Lange deutsche Komposita in Ueberschriften brechen auf schmalen Bildschirmen um, 2026-10-03. */
+        @media (max-width: 600px) {
+            :where(h1, h2, h3, h4) { overflow-wrap: break-word; hyphens: auto; }
+        }
+        /* Kopfzeile auf Smartphones im Hochformat, 2026-10-03. Logo, Menue-Symbol und Sprachumschalter passen ab 360 px in eine Zeile. */
+        @media (max-width: 480px) {
+            .nav-container, .header-content { padding-left: 12px; padding-right: 12px; }
+            .logo { margin-left: 0; }
+            .logo img { height: 44px; }
+            .language-switcher { margin-left: 6px; gap: 2px; }
+            .lang-link { padding: 4px 5px; }
+        }
+    </style>
+    <style>
+        /* Page-specific, agent-payment-providers-compared */
+        .article-list { margin: 0 0 20px 22px; color: var(--deep-charcoal); }
+        .article-list li { font-size: 1.05rem; line-height: 1.8; margin-bottom: 10px; }
+        .article-container.wide { max-width: 1040px; }
+        .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 16px; }
+        .compare-table { width: 100%; border-collapse: collapse; background: var(--pure-white); font-size: 0.92rem; line-height: 1.55; color: var(--deep-charcoal); }
+        .compare-table th, .compare-table td { border: 1px solid var(--warm-gray-light); padding: 14px 16px; text-align: left; vertical-align: top; }
+        .compare-table thead th { background: var(--warm-gray-light); color: var(--deep-charcoal); font-weight: 700; }
+        .compare-table tbody th { font-weight: 700; color: var(--deep-charcoal); }
+        .table-note { font-size: 0.85rem; color: var(--warm-gray-dark); }
+        @media (max-width: 768px) {
+            .compare-table { min-width: 720px; }
+        }
+    </style>
+    <style>
+        /* Tablet menu, 2026-12-09. Below 1100 px the main menu folds into the menu button, Frank's ruling of 2026-12-09. */
+        .mnav-toggle { display: none; background: none; border: none; font-size: 1.5rem; line-height: 1; padding: 8px; cursor: pointer; color: var(--deep-charcoal); }
+        @media (min-width: 1100px) { .nav-menu .nav-link { white-space: nowrap; } }
+        @media (max-width: 1099px) {
+            .mnav-toggle, .menu-toggle { display: block !important; }
+            .nav-menu { display: none !important; }
+            body.mnav-open .nav-menu, .nav-menu.active { display: flex !important; flex-direction: column; align-items: flex-start; gap: 16px; position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: 20px 24px; list-style: none; background: var(--warm-white); box-shadow: 0 8px 30px rgba(0,0,0,0.08); z-index: 1001; }
+            body.mnav-open .nav-menu ul, .nav-menu.active ul { display: flex !important; flex-direction: column; gap: 16px; margin: 0; padding: 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="https://contraco.net/" class="logo" id="site-logo">
+                <img src="https://contraco.net/Logo_rectangle.svg" alt="contraco" onerror="this.parentElement.classList.add('logo-failed');">
+                <span class="logo-fallback">contraco</span>
+            </a>
+            <div style="display: flex; align-items: center;">
+                <button class="mnav-toggle" type="button" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()">&#9776;</button>
+                <script>
+                function toggleMenu() {
+                    var open = document.body.classList.toggle('mnav-open');
+                    var b = document.querySelector('.mnav-toggle');
+                    if (b) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+                }
+                document.addEventListener('click', function (e) {
+                    if (e.target.closest && e.target.closest('.nav-menu a')) { document.body.classList.remove('mnav-open'); }
+                });
+            </script>
+                <ul class="nav-menu">
+                    <li><a href="https://contraco.net/" class="nav-link">Home</a></li>
+                    <li><a href="https://contraco.net/#services" class="nav-link">Services</a></li>
+                    <li><a href="https://contraco.net/#methodology" class="nav-link">Methodology</a></li>
+                    <li><a href="https://contraco.net/insights.html" class="nav-link active">Insights</a></li>
+                    <li><a href="https://contraco.net/about.html" class="nav-link">About</a></li>
+                    <li><a href="https://contraco.net/press.html" class="nav-link">Press</a></li>
+                    <li><a href="https://contraco.net/#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="language-switcher">
+                    <a href="https://contraco.net/agent-liability-bank-terms.html" class="lang-link active">EN</a>
+                    <a href="https://contraco.com/" class="lang-link">DE</a>
+                    <a href="https://contraco.com/" class="lang-link">RU</a>
+                    <a href="https://contraco.com/" class="lang-link">KO</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Hero -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-label">Analysis | Agentic Finance</span>
+                    <h1 class="hero-title">Your Agent, Your Loss: How US Banks Rewrote Their Terms for AI Agents</h1>
+                    <p class="hero-standfirst">Between October and December 2026, the largest US banks rewrote their online terms so that what an outside AI agent does with a customer's login counts as the customer's own act. California has started to ask whether that is fair. In the EU, the law sets a ceiling that a bank's terms cannot move for consumers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section white">
+            <div class="container">
+                <div class="article-container">
+                    <h2 class="section-h2">The short answer</h2>
+                    <p class="article-p">Wells Fargo, JPMorgan Chase, Citi and Bank of America have each told customers, in their agreements or on their websites, that activity by an AI agent given the customer's credentials is the customer's responsibility. The terms move the loss from a wrong agent action onto the customer before any court or regulator has said whether US consumer protection law allows that. In the EU, a consumer bears at most 50 euros of an unauthorized payment made with a lost, stolen or misappropriated payment instrument, and all of it only after fraud or intent or gross negligence, and a bank cannot contract a consumer out of that rule. Both markets end up at the same open question: whether handing an agent your login is in itself the act that decides the loss.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section gray">
+            <div class="container">
+                <div class="article-container wide">
+                    <h2 class="section-h2">What four banks changed</h2>
+                    <div class="table-wrap">
+                        <table class="compare-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Bank</th>
+                                    <th scope="col">What the terms or website say</th>
+                                    <th scope="col">When</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Wells Fargo</th>
+                                    <td>A customer who gives an AI agent access to the account is solely responsible for what it does, and use of any AI agent is at the customer's own risk. The customer must also keep evidence of revoking an agent's authority.</td>
+                                    <td>Online access agreement, effective November 24, 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">JPMorgan Chase</th>
+                                    <td>Customers certify that they have not shared login or account details with an AI application the bank has not approved, and are liable for costs arising from unauthorized AI use.</td>
+                                    <td>Digital services agreement, amended October 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Citi</th>
+                                    <td>If a customer gives an outside AI agent the online credentials or otherwise lets it act, Citi treats the agent's access and actions as authorized by the customer. Agents and features Citi itself provides are excluded.</td>
+                                    <td>Online terms, updated November 2026</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Bank of America</th>
+                                    <td>A web page tells customers that activity resulting from login details shared with an AI agent is their responsibility. The bank still lets customers use agents for credit card purchases.</td>
+                                    <td>Web page added November 2026</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-note">As published by the banks or reported by Reuters (December 7, 2026) and PCWorld (November 23, 2026), read on December 11, 2026. A description of the terms, not legal advice.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section white">
+            <div class="container">
+                <div class="article-container">
+                    <h2 class="section-h2">The terms classify the agent instead of governing it</h2>
+                    <p class="article-p">The four texts share one move. None of them sets a rule for what an agent may do. Each decides in advance how its actions are classified: once an agent acts with the customer's credentials, what it does counts as authorized by the customer. An authorized transaction falls outside the protection US law gives for unauthorized electronic transfers, under which Regulation E limits what a consumer can be made to pay. Whether a mistaken payment by an agent the customer let in is unauthorized under that rule has not been decided by a regulator. The banks' terms answer the question in their own favor before anyone asks it.</p>
+                    <p class="article-p">Citi goes furthest. According to Reuters, customers who use agents may no longer be reimbursed when their account is hacked, even where the hack does not involve the agent, and Citi says it is not responsible for investigating whether a transaction came from the customer or from a rogue agent.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section gray">
+            <div class="container">
+                <div class="article-container">
+                    <h2 class="section-h2">California asks whether this is fair</h2>
+                    <p class="article-p">On December 7, 2026, Reuters reported that Rohit Chopra, secretary of California's Business and Consumer Services Agency, said the state's consumer protection bureau is examining whether the largest banks unfairly hold customers responsible for losses tied to AI agents they connect to their accounts, and that his office is tracking how banks change their AI terms. He expects other states to look at the question too. That is a review, not a ruling. Until it ends, the terms apply as written.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section white">
+            <div class="container">
+                <div class="article-container">
+                    <h2 class="section-h2">The EU sets a ceiling</h2>
+                    <p class="article-p">In the EU the same question runs through the Payment Services Directive (Directive (EU) 2015/2366). For an unauthorized payment the bank refunds the payer (Article 73). The payer can be made to bear losses of at most 50 euros where a lost, stolen or misappropriated payment instrument was used, and bears all losses only after acting fraudulently or after breaching the duties of Article 69, among them keeping personalized security credentials safe, with intent or gross negligence (Article 74). Only a payment service user who is not a consumer can agree to set Article 74 aside (Article 61). In Germany the rule sits in § 675v BGB.</p>
+                    <p class="article-p">A European bank therefore cannot simply write into its terms that an agent's actions count as the customer's. What it can argue is that handing a login to an agent was gross negligence, and that is where the European disputes will be fought. How German banks phrase the duty in their own conditions is set out, in German, in <a href="https://contraco.de/ki-agent-zugangsdaten.html">Wer dem KI-Agenten sein Passwort gibt</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section gray">
+            <div class="container">
+                <div class="article-container">
+                    <h2 class="section-h2">What neither side settles</h2>
+                    <p class="article-p">Both systems ask who authorized the payment. Neither asks whether the agent did what the customer meant. An agent that buys the wrong item with valid credentials is authorized under the US terms, and under EU law the question is at best open. The record that would settle it, what the customer actually asked for, kept outside the agent and checked before the money moves, is the subject of <a href="https://agentic.contraco.net/agent-payment-disputes.html">The Agent Did It</a>. How the same banks first closed the door to consumer agents is covered in <a href="https://contraco.net/banks-agentic-commerce-trust.html">Trust Is the Bottleneck, and Banks Own It</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="article-section white">
+            <div class="container">
+                <div class="article-container">
+                    <h2 class="section-h2">Questions for a bank or fintech before admitting an agent</h2>
+                    <ol class="article-list">
+                        <li>Does your agreement classify agent actions as the customer's own, and would that clause survive the consumer protection law of each market you serve?</li>
+                        <li>What evidence would you need to show that a customer was grossly negligent in letting an agent in, and do you collect it today?</li>
+                        <li>Can you tell an agent's session from the customer's own, and do you record which one made each payment?</li>
+                        <li>Who holds the record of what the customer asked the agent to do, and can you obtain it in a dispute?</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2 class="cta-title">Start the conversation</h2>
+                <p class="cta-description">We advise companies on agentic commerce, from first assessment through to a defensible implementation decision.</p>
+                <a href="https://contraco.net/#contact" class="cta-button">
+                    Contact us
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="company-info">
+                    <div class="footer-links">
+                        <a href="https://contraco.net/">Home</a>
+                        <a href="https://contraco.net/about.html">About Us</a>
+                        <a href="https://contraco.net/#services">Services</a>
+                        <a href="https://contraco.net/#methodology">Methodology</a>
+                        <a href="https://contraco.net/insights.html">Insights</a>
+                        <a href="https://contraco.net/faq.html">FAQ</a>
+                        <a href="https://contraco.net/#contact">Contact</a>
+                        <a href="https://contraco.net/press.html">Press</a>
+                    </div>
+                    <h4>contraco USA</h4>
+                    <p>Premium transformation consulting combining strategic clarity, technological intelligence, and psychological depth.</p>
+                    <p><strong>Email:</strong> transformation@contraco.net</p>
+                    <p><strong>Phone:</strong> +1 (312) 940-0326</p>
+                </div>
+                <div class="imprint-section">
+                    <h4>Company Information</h4>
+                    <div class="imprint-details">
+                        <p><strong>contraco</strong></p>
+                        <p>1209 10th Ln.</p>
+                        <p>Ava, MO 65608</p>
+                        <p>United States</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-privacy-links">
+                    <a href="/privacy-statement.html">Privacy Statement</a> &bull; <a href="https://www.linkedin.com/company/contraco" rel="noopener">LinkedIn</a> &bull; <a href="https://www.linkedin.com/in/frankmeltke" rel="noopener">Frank Meltke on LinkedIn</a> &bull; <a href="https://meltke.com" rel="noopener">Frank Meltke</a>
+                </div>
+                <p>&copy; 2026 contraco. All rights reserved.</p>
+                <p class="trademark-notice">The Resonance Method™ is a trademark of contraco.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            const logo = document.getElementById('site-logo');
+            const img = logo.querySelector('img');
+            let retryCount = 0;
+            const maxRetries = 2;
+
+            function retryLoadLogo() {
+                retryCount++;
+                if (retryCount <= maxRetries) {
+                    img.src = img.src + '?retry=' + retryCount;
+                } else {
+                    logo.classList.add('logo-failed');
+                }
+            }
+
+            img.addEventListener('error', retryLoadLogo);
+            img.addEventListener('load', function() {
+                logo.classList.remove('logo-failed');
+            });
+        })();
+
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(248, 246, 243, 0.98)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.background = 'rgba(248, 246, 243, 0.95)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+<script>
+  window.goatcounter = { path: function(p) { return location.host + p } }
+</script>
+<script data-goatcounter="https://contraco.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
