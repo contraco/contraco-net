@@ -85,6 +85,7 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 - [Agentic Commerce FAQ](https://contraco.net/faq.html)
 - [Why a Trip Was Among Europe's First Agentic Purchases](https://contraco.net/first-agentic-purchase-travel.html)
 - [Agentic Commerce Framework: Six Levels](https://contraco.net/framework-agentic-commerce.html)
+- [How Agents Get In: Store Pages, Guest Checkout and the Missing Signature](https://contraco.net/how-agents-get-in.html)
 - [How Big Is Agentic Commerce?](https://contraco.net/how-big-is-agentic-commerce.html)
 - [contraco | Agentic Commerce Advisory Since 1998](https://contraco.net/)
 - [Insights: AI and Agentic Commerce](https://contraco.net/insights.html)
