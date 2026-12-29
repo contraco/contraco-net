@@ -49,7 +49,7 @@
     <meta name="theme-color" content="#C00000">
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Six elements to record, two items to carry in the payment message and a clear way to revoke the agent. contraco's proposal for payments made by AI agents.">
+    <meta name="description" content="An AI agent's authorization record should hold six elements. contraco also proposes two items for the payment message and a clear way to revoke the agent.">
     <meta name="keywords" content="AI agent authorization, agentic payments, authorization record, payment message, agent marker, revoke AI agent, Regulation E, standing authorization, contraco">
     <meta name="author" content="contraco">
 
@@ -57,17 +57,17 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://contraco.net/ai-agent-authorization-record.html">
     <meta property="og:title" content="What an AI Agent's Authorization Record Should Hold">
-    <meta property="og:description" content="Six elements to record, two items to carry in the payment message and a clear way to revoke the agent. contraco's proposal for payments made by AI agents.">
+    <meta property="og:description" content="An AI agent's authorization record should hold six elements. contraco also proposes two items for the payment message and a clear way to revoke the agent.">
     <meta property="og:logo" content="https://contraco.net/Logo_rectangle.svg">
     <meta property="og:image" content="https://contraco.net/contraco_4K.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image:width" content="1928">
+    <meta property="og:image:height" content="864">
     <meta property="og:image:alt" content="contraco - Digital Transformation Consulting">
 
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="What an AI Agent's Authorization Record Should Hold">
-    <meta name="twitter:description" content="Six elements to record, two items to carry in the payment message and a clear way to revoke the agent. contraco's proposal for payments made by AI agents.">
+    <meta name="twitter:description" content="An AI agent's authorization record should hold six elements. contraco also proposes two items for the payment message and a clear way to revoke the agent.">
     <meta name="twitter:image" content="https://contraco.net/contraco_4K.png">
 
     <script type="application/ld+json">
@@ -75,8 +75,9 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "What an AI Agent's Authorization Record Should Hold",
-    "description": "Six elements to record, two items to carry in the payment message and a clear way to revoke the agent. contraco's proposal for payments made by AI agents.",
+    "description": "An AI agent's authorization record should hold six elements. contraco also proposes two items for the payment message and a clear way to revoke the agent.",
     "url": "https://contraco.net/ai-agent-authorization-record.html",
+    "image": "https://contraco.net/contraco_4K.png",
     "datePublished": "2026-12-29",
     "dateModified": "2026-12-29",
     "author": {
@@ -131,7 +132,7 @@
     "@type": "WebPage",
     "url": "https://contraco.net/ai-agent-authorization-record.html",
     "name": "What an AI Agent's Authorization Record Should Hold | contraco",
-    "description": "Six elements to record, two items to carry in the payment message and a clear way to revoke the agent. contraco's proposal for payments made by AI agents.",
+    "description": "An AI agent's authorization record should hold six elements. contraco also proposes two items for the payment message and a clear way to revoke the agent.",
     "datePublished": "2026-12-29",
     "dateModified": "2026-12-29",
     "isPartOf": {
@@ -683,7 +684,7 @@
                     <h2 class="section-h2">Why a payment log is not enough</h2>
                     <p class="article-p">Two kinds of authorization need to be kept apart. In the first, the consumer sees the final amount and the payee and approves that payment. In the second, the consumer sets limits in advance and the agent pays later without asking again.</p>
                     <p class="article-p">In the second case nobody approves the specific amount and payee. The usual controls are a spending cap and a list of permitted merchants. <a href="https://contraco.net/agentic-commerce-delegation-chain.html">A price cap is not an amount, and an allowlist is not a payee</a>. Together they describe a budget. They limit the loss, but they do not show that the consumer wanted this purchase.</p>
-                    <p class="article-p">An ordinary payment log records the outcome of a payment. It does not record the authorization behind it.</p>
+                    <p class="article-p">An ordinary payment log records the outcome of a payment. It does not record the authorization behind it. How a signed mandate captures part of that is explained in <a href="https://contraco.net/ap2-mandate-explained.html">AP2 Mandate Explained</a>.</p>
                 </div>
             </div>
         </section>
@@ -736,7 +737,7 @@
                         </table>
                     </div>
                     <p class="article-p">The form should be structured and machine-readable. No single party in the agentic stack sees all six elements. The agent provider holds the instruction, the merchant holds the offer and the institution holds the payment.</p>
-                    <p class="article-p">The party whose conduct is in dispute should not hold the only record. The record should also be kept at least as long as a consumer can dispute the payment. Which dispute needs which evidence is set out in <a href="https://agentic.contraco.net/agent-payment-disputes.html">The Agent Did It</a>.</p>
+                    <p class="article-p">The party whose conduct is in dispute should not hold the only record. The record should also be kept at least as long as a consumer can dispute the payment. Which dispute needs which evidence is set out in <a href="https://agentic.contraco.net/agent-payment-disputes.html">The Agent Did It</a>. Who answers for the agent itself is a separate question, covered in <a href="https://contraco.net/who-audits-the-ai-agent.html">Who Is Liable When an AI Agent Buys?</a></p>
                 </div>
             </div>
         </section>
@@ -759,7 +760,7 @@
             <div class="container">
                 <div class="article-container">
                     <h2 class="section-h2">Revoking the agent's authority</h2>
-                    <p class="article-p">A standing authorization should state how it is revoked and from what moment the revocation takes effect. It should also have an end date, after which it expires without any action by the consumer.</p>
+                    <p class="article-p">A standing authorization should state how it is revoked and from what moment the revocation takes effect. It should also have an end date, after which it expires without any action by the consumer. Revocation is one of the five links tested in <a href="https://contraco.net/mandate-chain-diagnostic.html">The Mandate Chain Diagnostic</a>.</p>
                     <p class="article-p">Revocation deserves its own rule. In the United States, the official interpretation of Regulation E, comment 2(m)-2, says that a consumer who gives another person an access device is fully liable when that person exceeds the authority given, until the consumer notifies the institution that the person is no longer authorized. The comments on this definition do not mention software or AI agents. Whether they apply to an agent is for regulators and courts to decide.</p>
                     <p class="article-p">In practice, consumers need a simple way to tell their institution that an agent is no longer authorized, and a time-stamped confirmation that the notice was received. How large US banks assign the loss from an agent's actions is covered in <a href="https://contraco.net/agent-liability-bank-terms.html">Your Agent, Your Loss</a>.</p>
                 </div>
