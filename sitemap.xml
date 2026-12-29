@@ -56,13 +56,13 @@
   </url>
   <url>
     <loc>https://contraco.net/agentic-commerce-delegation-chain.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://contraco.net/agentic-commerce-governance.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -105,6 +105,12 @@
   <url>
     <loc>https://contraco.net/ai-adoption-research.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://contraco.net/ai-agent-authorization-record.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -344,7 +350,7 @@
   </url>
   <url>
     <loc>https://contraco.net/insights.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
