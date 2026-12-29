@@ -71,6 +71,7 @@ contraco publishes across four domains: [English](https://contraco.net), [German
 - [Copyright](https://contraco.net/copyright.html)
 - [Cultural Adaptation in Digital Transformation](https://contraco.net/cultural-adaptation-guide.html)
 - [Dark Agentic Traffic](https://contraco.net/dark-agentic-traffic.html)
+- [The EU Digital Fairness Act and AI Agents That Buy](https://contraco.net/digital-fairness-act-ai-agents.html)
 - [Digital Transformation ROI: What to Measure](https://contraco.net/digital-transformation-roi.html)
 - [The Germany Problem Nobody Warns You About](https://contraco.net/european-entry-1-germany-problem.html)
 - [What a Real European Beachhead Looks Like](https://contraco.net/european-entry-10-european-beachhead.html)
