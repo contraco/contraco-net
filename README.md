@@ -8,7 +8,7 @@
 
 ## Overview
 
-This is the primary international website for Contraco, a digital transformation and AI strategy consulting firm with 27 years of experience. The site serves as the main English-language hub and x-default destination for the Contraco brand globally.
+This is the primary international website for Contraco, a digital transformation and AI strategy consulting firm with 29 years of experience. The site serves as the main English-language hub and x-default destination for the Contraco brand globally.
 
 ## Site Structure
 
@@ -114,7 +114,7 @@ Site is deployed via GitHub Pages:
 ## Content Guidelines
 
 ### Messaging
-- **Experience:** Emphasize 27 years of expertise
+- **Experience:** Emphasize 29 years of expertise
 - **Approach:** Human-centered, strategic, proven
 - **Audience:** C-level executives, transformation leaders
 - **Tone:** Professional, authoritative, approachable
